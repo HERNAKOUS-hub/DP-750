@@ -1,0 +1,4 @@
+Pillow
+reportlab
+networkx
+numpy

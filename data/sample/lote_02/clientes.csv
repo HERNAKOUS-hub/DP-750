@@ -1,0 +1,21 @@
+Correo|ID_Cliente|Telefono_Basura|Country|NOMBRE|updated_at
+f@example.com|N/A|BASURA|ES|Fantasma|2026-10-01 00:00:00
+  cliente64@example.com  |C-064||CO|JOSÉ MUÑOZ|01/11/2026 00:00:00
+f@example.com|C900|BASURA|ES|Fantasma|2026-10-01 00:00:00|sobra|y sobra
+cliente62 @ example.com|C062||AR|MarÃ­a NÃºÃ±ez|2026/11/01 00:00:00
+C902|"comillas sin cerrar|x
+cliente65@example.com|c065|llamar tarde|per|  José López  |2026/11/01 00:00:00
+--- fin de pagina 1 ---
+CLIENTE63@EXAMPLE.COM|c063||peru|​Lucía Gómez|2026/11/01 00:00:00
+C901|fila truncada
+cliente37 @ example.com|c_37|000|CL|Raúl López|01-11-2026 00:00:00
+cliente1 @ example.com|C001|000|Chile|Sofía   Muñoz|01-11-2026 00:00:00
+f@example.com||BASURA|ES|Fantasma|2026-10-01 00:00:00
+|||||
+f@example.com|C900|BASURA|ES|Fantasma|nunca
+cliente30@example.com| C030 |000|Chile|sofía muñoz| 2026-11-01 00:00:00 
+f@example.com|XYZ|BASURA|ES|Fantasma|2026-10-01 00:00:00
+cliente2 @ example.com|C-002|000|chl|LUCÍA GÓMEZ|01/11/2026 00:00:00
+
+CLIENTE61@EXAMPLE.COM|C061|llamar tarde|MEX|Tomás García|2026/11/01 00:00:00
+cliente40@example.com|C040|llamar tarde|Chile|José   Díaz|2026-11-01 00:00:00

@@ -1,0 +1,48 @@
+bundle:
+  name: dp750_ventas
+
+variables:
+  catalogo:
+    default: workspace
+
+resources:
+  jobs:
+    pipeline_ventas:
+      name: dp750_pipeline_ventas
+      max_concurrent_runs: 1
+      parameters:
+        - name: catalogo
+          default: ${var.catalogo}
+        - name: lote
+          default: lote_01
+      # Sin definición de clúster: las tareas usan cómputo serverless.
+      tasks:
+        - task_key: preparar
+          notebook_task:
+            notebook_path: ./notebooks/00_setup.py
+        - task_key: ingestar
+          depends_on:
+            - task_key: preparar
+          notebook_task:
+            notebook_path: ./notebooks/01_ingesta.py
+        - task_key: limpiar
+          depends_on:
+            - task_key: ingestar
+          max_retries: 1
+          notebook_task:
+            notebook_path: ./notebooks/02_limpieza.py
+        - task_key: publicar
+          depends_on:
+            - task_key: limpiar
+          notebook_task:
+            notebook_path: ./notebooks/03_transformacion.py
+        - task_key: verificar
+          depends_on:
+            - task_key: publicar
+          notebook_task:
+            notebook_path: ./notebooks/04_validacion.py
+
+targets:
+  dev:
+    default: true
+    mode: development

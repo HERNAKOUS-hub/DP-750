@@ -1,0 +1,6 @@
+# Los datos en bruto deben conservarse byte a byte (CRLF, BOM, caracteres extraños)
+data/sample/** -text
+
+# Binarios
+*.png binary
+*.pdf binary

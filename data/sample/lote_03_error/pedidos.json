@@ -1,0 +1,3 @@
+{"precio_unitario": "  281.58  ", "cantidad": "+2", "fecha_pedido": "28-10-2026 08:19:18", "fecha_actualizacion": "2026-10-28T08:19:18", "pedido_id": "​O00501", "cliente_id": "c021", "producto_id": " P14 ", "estado": "pendiente"}
+{"fecha_pedido": "26/10/2026 19:12:12", "precio_unitario": "€137.51", "cantidad": "3,00", "producto_id": "P06", "pedido_id": "o00502", "debug": "revisar!!", "estado": "  ENTREGADO", "fecha_actualizacion": "2026-10-26T19:12:12", "cliente_id": "c_42"}
+{"pedido_id": "o_503", "producto_id": "P01", "estado": "entregdo", "cantidad": "+1", "fecha_pedido": "2026-10-11T15:20:14", "cliente_id": "c_35", "precio_unitario": "  190.15  ", "fecha_actualizacion": "11-10-2026 15:20:14"}

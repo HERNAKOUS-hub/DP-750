@@ -1,0 +1,259 @@
+{
+  "aplicado_utc": "2026-11-29 12:46",
+  "pasos": [
+    {
+      "sentencia": "(antes) muestra del correo",
+      "resultado": {
+        "columnas": [
+          "cliente_id",
+          "email"
+        ],
+        "filas": [
+          [
+            "C001",
+            "cliente1@example.com"
+          ],
+          [
+            "C002",
+            "cliente2@example.com"
+          ],
+          [
+            "C003",
+            "cliente3@example.com"
+          ],
+          [
+            "C004",
+            "cliente4@example.com"
+          ],
+          [
+            "C005",
+            "cliente5@example.com"
+          ]
+        ]
+      }
+    },
+    {
+      "sentencia": "COMMENT ON TABLE workspace.ventas_gold.ventas_cliente IS 'Ventas por cliente, sin pedidos cancelados. Datos sintéticos.'",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "ALTER TABLE workspace.ventas_gold.ventas_cliente ALTER COLUMN email COMMENT 'Correo sintético; se trata como dato personal.'",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "ALTER TABLE workspace.ventas_gold.ventas_cliente SET TAGS ('capa' = 'gold', 'datos' = 'sinteticos')",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "ALTER TABLE workspace.ventas_gold.ventas_cliente ALTER COLUMN email SET TAGS ('sensibilidad' = 'pii')",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "GRANT USE CATALOG ON CATALOG workspace TO `analistas`",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "GRANT USE SCHEMA ON SCHEMA workspace.ventas_gold TO `analistas`",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "GRANT SELECT ON SCHEMA workspace.ventas_gold TO `analistas`",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "SHOW GRANTS ON SCHEMA workspace.ventas_gold",
+      "resultado": {
+        "columnas": [
+          "Principal",
+          "ActionType",
+          "ObjectType",
+          "ObjectKey"
+        ],
+        "filas": [
+          [
+            "analistas",
+            "SELECT",
+            "SCHEMA",
+            "workspace.ventas_gold"
+          ],
+          [
+            "analistas",
+            "USE SCHEMA",
+            "SCHEMA",
+            "workspace.ventas_gold"
+          ]
+        ]
+      }
+    },
+    {
+      "sentencia": "REVOKE SELECT ON SCHEMA workspace.ventas_gold FROM `analistas`",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "SHOW GRANTS ON SCHEMA workspace.ventas_gold",
+      "resultado": {
+        "columnas": [
+          "Principal",
+          "ActionType",
+          "ObjectType",
+          "ObjectKey"
+        ],
+        "filas": [
+          [
+            "analistas",
+            "USE SCHEMA",
+            "SCHEMA",
+            "workspace.ventas_gold"
+          ]
+        ]
+      }
+    },
+    {
+      "sentencia": "GRANT SELECT ON SCHEMA workspace.ventas_gold TO `analistas`",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "CREATE OR REPLACE FUNCTION workspace.ventas_gold.mascara_email(email STRING)\nRETURNS STRING\nRETURN CASE WHEN is_account_group_member('administradores_ventas') THEN email\n            ELSE regexp_replace(email, '^[^@]+', '***') END",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "ALTER TABLE workspace.ventas_gold.ventas_cliente\nALTER COLUMN email SET MASK workspace.ventas_gold.mascara_email",
+      "resultado": {
+        "columnas": [],
+        "filas": []
+      }
+    },
+    {
+      "sentencia": "SELECT cliente_id, email FROM workspace.ventas_gold.ventas_cliente LIMIT 5",
+      "resultado": {
+        "columnas": [
+          "cliente_id",
+          "email"
+        ],
+        "filas": [
+          [
+            "C030",
+            "***@example.com"
+          ],
+          [
+            "C056",
+            "***@example.com"
+          ],
+          [
+            "C041",
+            "***@example.com"
+          ],
+          [
+            "C019",
+            "***@example.com"
+          ],
+          [
+            "C035",
+            "***@example.com"
+          ]
+        ]
+      }
+    }
+  ],
+  "etiquetas": {
+    "columnas": [
+      "column_name",
+      "tag_name",
+      "tag_value"
+    ],
+    "filas": [
+      [
+        "email",
+        "sensibilidad",
+        "pii"
+      ]
+    ]
+  },
+  "mascaras": {
+    "columnas": [
+      "table_name",
+      "column_name",
+      "mask_name"
+    ],
+    "filas": [
+      [
+        "ventas_cliente",
+        "email",
+        "workspace.ventas_gold.mascara_email"
+      ]
+    ]
+  },
+  "permisos_finales": {
+    "columnas": [
+      "Principal",
+      "ActionType",
+      "ObjectType",
+      "ObjectKey"
+    ],
+    "filas": [
+      [
+        "analistas",
+        "SELECT",
+        "SCHEMA",
+        "workspace.ventas_gold"
+      ],
+      [
+        "analistas",
+        "USE SCHEMA",
+        "SCHEMA",
+        "workspace.ventas_gold"
+      ]
+    ]
+  },
+  "tras_reejecutar_el_job": {
+    "lote": "lote_02",
+    "resultado": "SUCCESS",
+    "mascara": "se mantiene",
+    "etiquetas": "se mantienen",
+    "permisos": [
+      "SELECT",
+      "USE SCHEMA"
+    ],
+    "pedidos_en_silver": 560
+  },
+  "linaje": [
+    [
+      "workspace.ventas_silver.clientes",
+      "workspace.ventas_gold.ventas_cliente"
+    ],
+    [
+      "workspace.ventas_silver.pedidos",
+      "workspace.ventas_gold.ventas_cliente"
+    ]
+  ]
+}

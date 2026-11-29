@@ -1,0 +1,42 @@
+{
+  "lote_01": {
+    "clientes": {
+      "leidos": 90,
+      "rechazados": 10,
+      "duplicados": 20,
+      "validos_unicos": 60
+    },
+    "productos": {
+      "leidos": 27,
+      "rechazados": 8,
+      "duplicados": 4,
+      "validos_unicos": 15
+    },
+    "pedidos": {
+      "leidos": 643,
+      "rechazados": 59,
+      "duplicados": 84,
+      "validos_unicos": 500
+    }
+  },
+  "lote_02": {
+    "clientes": {
+      "leidos": 20,
+      "rechazados": 10,
+      "duplicados": 0,
+      "validos_unicos": 10
+    },
+    "productos": {
+      "leidos": 0,
+      "rechazados": 0,
+      "duplicados": 0,
+      "validos_unicos": 0
+    },
+    "pedidos": {
+      "leidos": 174,
+      "rechazados": 59,
+      "duplicados": 5,
+      "validos_unicos": 110
+    }
+  }
+}

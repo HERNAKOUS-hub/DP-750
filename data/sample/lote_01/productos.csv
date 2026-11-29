@@ -1,0 +1,28 @@
+ID_Producto;NOMBRE;Categoria;Precio_Lista;Updated_At
+​P09;  Producto Modelo 9  ;IT;146,79 €;2026/10/01 00:00:00
+P91;Precio negativo;Hogar;-5,00;2026-10-01 00:00:00
+p_15;Producto Modelo 15;Informatica;2.055,97 EUR;2026-10-01T00:00:00Z
+P03;producto modelo 3;Informatica;89.41;2026-10-01 00:00:00
+p_7;  Producto Modelo 7  ;Hogar;  57.75  ;2026-10-01T00:00:00
+p_8;​Producto Modelo 8;Oficina;134.66;2026-10-01 00:00:00
+p_14;producto modelo 14;Oficina;€281.58;2026/10/01 00:00:00
+P01;producto modelo 1;Hogar;  190.15  ;1790812800
+P-13;producto modelo 13;HOGAR ;€182.65; 2026-10-01 00:00:00 
+P11	;Producto Modelo 11;OFFICE;102.29 EUR;2026-10-01 00:00:00
+P-12;producto modelo 12;Informatica;€195.78;2026-10-01 00:00:00
+ P04 ;PRODUCTO MODELO 4;HOGAR ;149.74; 2026-10-01 00:00:00 
+P02;Producto   Modelo   2;OFFICE;€139.06;01/10/2026 00:00:00
+P93;fila truncada
+p_12;Producto Modelo 12; informática ;195.78;2026-10-01T00:00:00Z
+P92;En dólares;Hogar;$10.00;2026-10-01 00:00:00
+P04	;Producto Modelo 4;HOGAR ;149.74 EUR;2026/10/01 00:00:00
+P94;;Hogar;10.00;2026-10-01 00:00:00
+P90;Sin precio;Hogar;;2026-10-01 00:00:00
+​P05;Producto Modelo 5;Oficina;1,363.80;01-10-2026 00:00:00
+P-10;  Producto Modelo 10  ;home;1164,89 €;2026/10/01 00:00:00
+
+;Sin id;Hogar;10.00;2026-10-01 00:00:00
+p02;PRODUCTO MODELO 2;Oficina;€139.06;2026-10-01 00:00:00
+p_6;Producto Modelo 6;IT;137,51 €;01/10/2026 00:00:00
+;;;;
+P-11;  Producto Modelo 11  ;oficina;102,29;1790812800

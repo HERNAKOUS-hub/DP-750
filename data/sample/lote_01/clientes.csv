@@ -1,0 +1,92 @@
+﻿ Cliente_ID , Nombre ,E_Mail, País ,FECHA_ACTUALIZACION
+​C026,NOMBRE ANTIGUO,cliente26@example.com,Argentina,2026-01-15T00:00:00Z
+c_1,Sofía Muñoz,cliente1@example.com,MEX,2026-10-01T00:00:00Z
+C042,​Iñaki Díaz,  cliente42@example.com  ,CO,2026-10-01 00:00:00
+C011,María   Martín,NULL,per,01-10-2026 00:00:00
+c_27,InÃ©s MuÃ±oz,cliente27@example.com,AR,2026-10-01 00:00:00
+C900,Fantasma,f@example.com,ES,nunca
+c023,maría pérez,cliente23@example.com,arg,2026-10-01T00:00:00Z
+ C019 ,Elena Muñoz,  cliente19@example.com  ,Chile,2026-10-01T00:00:00
+c_26,  Lucía Muñoz  ,cliente26@example.com,Perú, 2026-10-01 00:00:00 
+C057	,  Inés López  ,  cliente57@example.com  ,EspaÃ±a,2026-10-01T00:00:00Z
+C015,​María López,  cliente15@example.com  ,chl,01-10-2026 00:00:00
+C901,fila truncada
+​C034,  Elena Muñoz  ,CLIENTE34@EXAMPLE.COM,??,01/10/2026 00:00:00
+N/A,Fantasma,f@example.com,ES,2026-10-01 00:00:00
+C006,​Raúl Núñez,cliente6 @ example.com,AR,2026-10-01T00:00:00Z
+c010,Elena   Núñez,CLIENTE10@EXAMPLE.COM,per,01/10/2026 00:00:00
+​C046,​José López,cliente46 @ example.com,México,2026-10-01T00:00:00Z
+ C054 ,InÃ©s PÃ©rez,cliente54@example.com,CL, 2026-10-01 00:00:00 
+ C031 ,elena muñoz,CLIENTE31@EXAMPLE.COM,México,2026-10-01 00:00:00
+,,,,
+C060,josé muñoz,cliente60@example.com,PE,01/10/2026 00:00:00
+C017,  Tomás López  ,cliente17 @ example.com,??,1790812800
+C-038,Iñaki López,cliente38@example.com,Spain,2026-10-01T00:00:00
+c_51,​Sofía Pérez,cliente51 @ example.com,N/A,2026-10-01T00:00:00Z
+C-027,  Inés Muñoz  ,CLIENTE27@EXAMPLE.COM,arg, 2026-10-01 00:00:00 
+C037,RAÚL LÓPEZ,cliente37 @ example.com,Chile,1790812800
+C021,AndrÃ©s GÃ³mez,cliente21 @ example.com,Argentina,01-10-2026 00:00:00
+c_32,​Inés Gómez,cliente32 @ example.com,MÃ©xico,2026-10-01T00:00:00Z
+​C030,  Sofía Muñoz  ,  cliente30@example.com  ,CO,2026/10/01 00:00:00
+C-053,Nombre   Antiguo,cliente53 @ example.com,arg, 2026-01-15 00:00:00 
+
+C-041,  Inés Díaz  ,cliente41 @ example.com,arg,01-10-2026 00:00:00
+c_25,InÃ©s MartÃ­n,cliente25@example.com, COLOMBIA ,2026-10-01T00:00:00Z
+XYZ,Fantasma,f@example.com,ES,2026-10-01 00:00:00
+C-022,  Andrés Gómez  ,a@@example.com, COLOMBIA , 2026-10-01 00:00:00 
+c_16,Inés Muñoz,cliente16 @ example.com,mx ,2026-10-01T00:00:00
+ C018 ,ELENA LÓPEZ,  cliente18@example.com  ,CO,2026/10/01 00:00:00
+ C024 ,  Andrés Pérez  ,cliente24@example.com, COLOMBIA , 2026-10-01 00:00:00 
+C039,elena gómez,  cliente39@example.com  ,per,2026-10-01 00:00:00
+c_12,SOFÍA DÍAZ,CLIENTE12@EXAMPLE.COM,Spain,2026-10-01T00:00:00
+C-048,​Sofía García,CLIENTE48@EXAMPLE.COM,chl,1790812800
+C055	,TomÃ¡s NÃºÃ±ez,NULL,Argentina,01/10/2026 00:00:00
+C015	,NOMBRE ANTIGUO,CLIENTE15@EXAMPLE.COM,AR,15-01-2026 00:00:00
+C035,​Iñaki Pérez,  cliente35@example.com  ,MÃ©xico,01/10/2026 00:00:00
+​C005,MarÃ­a MuÃ±oz,cliente5 @ example.com,Argentina,2026/10/01 00:00:00
+ Cliente_ID , Nombre ,E_Mail, País ,FECHA_ACTUALIZACION
+c043,Nombre Antiguo,cliente43@example.com,AR,2026-01-15T00:00:00Z
+C900,Fantasma,f@example.com,ES,2026-10-01 00:00:00,sobra,y sobra
+--- fin de pagina 1 ---
+c019,Elena   Muñoz,cliente19 @ example.com,chl,2026-10-01 00:00:00
+c_4,ANDRÉS DÍAZ,  cliente4@example.com  ,Colombia,01/10/2026 00:00:00
+​C047,  Lucía Núñez  ,  cliente47@example.com  ,PE,01/10/2026 00:00:00
+c029,​Iñaki Núñez,cliente29 @ example.com,España, 2026-10-01 00:00:00 
+C008,maría muñoz,cliente8 @ example.com,peru,2026-10-01T00:00:00
+c052,Raúl Muñoz,  cliente52@example.com  ,MÃ©xico,1790812800
+​C040,Nombre Antiguo,cliente40 @ example.com,Argentina, 2026-01-15 00:00:00 
+C-003,MarÃ­a NÃºÃ±ez,  cliente3@example.com  ,España,2026-10-01T00:00:00
+ C050 ,Elena   García,CLIENTE50@EXAMPLE.COM,per,2026/10/01 00:00:00
+C-049,Tomás Núñez,  cliente49@example.com  ,arg,01/10/2026 00:00:00
+c009,tomás muñoz,cliente9@example.com,PE,01-10-2026 00:00:00
+C-044,Inés   López,,mx ,2026-10-01 00:00:00
+c_33,raúl muñoz,-, Es ,2026-10-01 00:00:00
+C059,​Sofía García,cliente59 @ example.com, COLOMBIA ,01-10-2026 00:00:00
+​C014,inés díaz,cliente14@example.com,per,2026-10-01 00:00:00
+,Fantasma,f@example.com,ES,2026-10-01 00:00:00
+C016,inés muñoz,CLIENTE16@EXAMPLE.COM,mx ,2026-10-01 00:00:00
+c028,Elena   Muñoz,cliente28@example.com,Colombia,2026-10-01T00:00:00
+C001,Nombre Antiguo,CLIENTE1@EXAMPLE.COM,Argentina,1768435200
+C020,maría martín,cliente20 @ example.com,Chile,01/10/2026 00:00:00
+C036,María   Díaz,  cliente36@example.com  ,España, 2026-10-01 00:00:00 
+C058,Elena   Martín,CLIENTE58@EXAMPLE.COM,CL,1790812800
+​C049,​Nombre Antiguo,cliente49 @ example.com,AR, 2026-01-15 00:00:00 
+C-029,Nombre Antiguo,cliente29@example.com,AR,1768435200
+​C023,  María Pérez  ,CLIENTE23@EXAMPLE.COM,arg,01-10-2026 00:00:00
+C902,"comillas sin cerrar,x
+C051,SofÃ­a PÃ©rez,cliente51@example.com,Narnia,2026-10-01T00:00:00
+C-045,María   Díaz,CLIENTE45@EXAMPLE.COM,col,2026-10-01T00:00:00Z
+c002,Lucía Gómez,  cliente2@example.com  ,Perú,2026-10-01T00:00:00
+C010,​Elena Núñez,  cliente10@example.com  ,PE,01-10-2026 00:00:00
+C-007,Inés García,CLIENTE7@EXAMPLE.COM,mexico, 2026-10-01 00:00:00 
+C-055,  Tomás Núñez  ,cliente.arroba.example.com,AR, 2026-10-01 00:00:00 
+C-056,  Iñaki Pérez  ,CLIENTE56@EXAMPLE.COM,AR,2026-10-01 00:00:00
+C-022,​Andrés Gómez,a@@example.com,Colombia,2026/10/01 00:00:00
+c053,LucÃ­a GarcÃ­a,  cliente53@example.com  , COLOMBIA ,2026-10-01T00:00:00Z
+​C045,MARÍA DÍAZ,  cliente45@example.com  ,col,01/10/2026 00:00:00
+C013,josé lópez,  cliente13@example.com  ,MEX,2026-10-01T00:00:00Z
+c_49,Tomás Núñez,cliente49 @ example.com,Argentina,2026/10/01 00:00:00
+ C040 ,José   Díaz,cliente40 @ example.com,chl,2026-10-01 00:00:00
+c012,Sofía Díaz,cliente12@example.com,España,01/10/2026 00:00:00
+C046,JOSÉ LÓPEZ,  cliente46@example.com  ,MÃ©xico,01-10-2026 00:00:00
+C043,IÃ±aki GÃ³mez,CLIENTE43@EXAMPLE.COM,ES,01-10-2026 00:00:00
